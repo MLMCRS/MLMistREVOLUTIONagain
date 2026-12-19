@@ -1,12 +1,13 @@
 ---
 title: "物理学胡话——真理少了一步"
+subtitle: "自然辩证法的当代形式与革命乐观主义的科学根据"
 tags:
   - 报纸
 ---
 
 
 
-<div style="color:#C62228; text-align:right; font-size:1.6em; font-weight:bold;">自然辩证法的当代形式与革命乐观主义的科学根据</div>
+
 
 ## 导论
 

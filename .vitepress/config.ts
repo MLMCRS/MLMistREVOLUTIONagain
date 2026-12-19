@@ -17,6 +17,7 @@ import { join } from 'node:path'
 import { existsSync } from 'node:fs'
 import { VitePWA } from 'vite-plugin-pwa'
 import { resolve } from 'node:path'
+import { withTikzJax } from 'vitepress-plugin-tikzjax/config'
 
 // Use pagefind_extended binary on Termux (android-arm64)
 const isTermux = platform() === 'android' && arch() === 'arm64'
@@ -67,7 +68,7 @@ function extractFirstParagraph(content: string): string {
 }
 
 async function config() {
-  return defineConfig(withSidebar({
+  return withTikzJax(defineConfig(withSidebar({
     lang: "zh-CN",
     title: "继续革命社&文革斗争社",
     description: "继续革命社&文革斗争社网站",
@@ -337,6 +338,10 @@ async function config() {
       "tags.md",
 
     ]
-  }));
+  })), {
+    heavyTimeoutMs: 120000,
+    baseUrl: 'https://cdn.jsdelivr.net/npm/@drgrice1/tikzjax@1.0.0-beta24/dist',
+    pgfplotsDumpUrl: 'https://cdn.jsdelivr.net/npm/vitepress-plugin-tikzjax@1.1.0/dump/core-pgfplots.dump.gz',
+  });
 }
 export default config();

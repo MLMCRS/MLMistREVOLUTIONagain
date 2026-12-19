@@ -1,12 +1,13 @@
 ---
 title: "回看唯物辩证法"
+subtitle: "用唯物辩证法评价唯物辩证法"
 tags:
   - 报纸
 ---
 
 
 
-<div style="color:#C62228; text-align:right; font-size:1.6em; font-weight:bold;">用唯物辩证法评价唯物辩证法</div>
+
 
 ## 导论：用唯物辩证法重审唯物辩证法
 

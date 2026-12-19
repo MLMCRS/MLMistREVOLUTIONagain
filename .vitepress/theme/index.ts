@@ -6,10 +6,11 @@ import TwoslashFloatingVue from "@shikijs/vitepress-twoslash/client";
 import "@shikijs/vitepress-twoslash/style.css";
 import type { EnhanceAppContext } from "vitepress";
 import { registerSW } from "virtual:pwa-register";
+import { createTikzTheme } from "vitepress-plugin-tikzjax";
 
 import "./custom.css";
 
-export default {
+const theme = {
   extends: Theme,
   Layout: MyLayout,
   enhanceApp({ app }: EnhanceAppContext) {
@@ -25,3 +26,5 @@ export default {
     }
   },
 };
+
+export default createTikzTheme(theme);

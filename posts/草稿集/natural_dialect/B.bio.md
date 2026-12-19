@@ -1,14 +1,17 @@
 ---
 title: "假说、尺度与界线"
+subtitle:
+  - "从《自然辩证法》的遗传学论战看生物学的辩证批判"
+  - "兼评现代演化生物学中的机械还原论与系统综合"
 tags:
   - 报纸
 ---
 
 
 
-<div style="color:#C62228; text-align:right; font-size:1.6em; font-weight:bold;">从《自然辩证法》的遗传学论战看生物学的辩证批判</div>
 
-<div style="color:#C62228; text-align:right; font-size:1.6em; font-weight:bold;">兼评现代演化生物学中的机械还原论与系统综合</div>
+
+
 
 ## 引言：从物理基底向生命尺度的跃迁与生物学批判的任务
 

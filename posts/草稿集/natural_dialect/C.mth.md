@@ -1,14 +1,17 @@
 ---
 title: "形式、流动与实践"
+subtitle:
+  - "从马克思《数学手稿》看数学的唯物辩证法与基础危机"
+  - "兼评极限论、符号边界、证明可靠性及理科教育之路"
 tags:
   - 报纸
 ---
 
 
 
-<div style="color:#C62228; text-align:right; font-size:1.6em; font-weight:bold;">从马克思《数学手稿》看数学的唯物辩证法与基础危机</div>
 
-<div style="color:#C62228; text-align:right; font-size:1.6em; font-weight:bold;">兼评极限论、符号边界、证明可靠性及理科教育之路</div>
+
+
 
 ## 导论
 
