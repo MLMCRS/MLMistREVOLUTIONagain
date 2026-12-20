@@ -18,7 +18,7 @@ onContentUpdated(() => {
 </script>
 <template>
   <Giscus id="comments"
-    repo="maoist2009/MLMistREVOLUTIONagain"
+    repo="MLMCRS/MLMistREVOLUTIONagain"
     repo-id="R_kgDON1IXoA"
     data-category="Show and tell"
     data-category-id="DIC_kwDON1IXoM4CoUiZ"
