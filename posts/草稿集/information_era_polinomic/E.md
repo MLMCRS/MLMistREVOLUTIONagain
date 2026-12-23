@@ -155,35 +155,36 @@ AGPLv3是数字公地针对现代云端垄断资本与SaaS设租集中营发动�
 值得补充的是，2024年以来人工智能领域出现了另一种表面“反常”的策略：部分大型科技公司与追赶型资本主动将耗费巨额预付资本训练出的大模型参数权重向社会公开（即“开源权重”模式）。这并非资本突然回归了公地伦理，而是因为当代数字垄断的真正卡脖子咽喉已从“代码与模型权重”进一步上移至**先进制程芯片、超大规模算力集群与能源电力底座**。通过免费开放模型权重（将互补品公地化），后发资本不仅得以绕开核心霸权者的闭源API收费壁垒、绑定自家的云算力调度与硬件生态，更直接击穿了先行巨头闭源模型权重的社会必要再生产价值，引发剧烈的无形损耗（道德贬值），迫使对手前期投入的天量预训练研发资本在尚未完成分摊回收前便遭遇周转危机。这恰恰证明，只要关键物质生产资料依然归私人或垄断集团占有，即便模型权重本身开放，其背后依然受制于资本竞争与技术霸权的铁律。同时，技术公地的命运始终随经济危机周期剧烈震荡：每逢增长放缓、融资退潮与盈利危机逼近，中小基础软件厂商被迫收紧许可（转向源码可用协议）以保卫现金流，而追赶型巨头则更激进地祭出“开源权重”武器去引爆先行者预训练固定资本的无形损耗贬值危机——危机不仅撕裂资本本身，也不断把公地卷入更猛烈的商业绞杀与重塑之中。
 
 [^72]: 关于1557年玛丽一世特许状与伦敦出版商公会（Stationers' Company）的设立及特权，参见 Patterson, L. R. (1968). *Copyright in Historical Perspective*. Vanderbilt University Press, Ch. 3; Blagden, C. (1960). *The Stationers’ Company: A History, 1403–1959*. Harvard University Press, Ch. 2.
-    
+
 [^74]: 关于1695年英国议会拒绝延长《印刷许可法》（Licensing Act）及其对出版商公会垄断的冲击，参见 Patterson, L. R. (1968). *Copyright in Historical Perspective*. Vanderbilt University Press, Ch. 5; Rose, M. (1993). *Authors and Owners: The Invention of Copyright*. Harvard University Press, Ch. 1.
-    
+
 [^73]: *Statute of Anne*, 8 Ann., c. 19 (1710). 关于该法案的立法史与阶级分析，参见 Rose, M. (1993). *Authors and Owners: The Invention of Copyright*. Harvard University Press, Ch. 2; Patterson, L. R. (1968). *Copyright in Historical Perspective*. Vanderbilt University Press, Ch. 6.
-    
+
 [^75]: *United States v. Western Electric Co.*, 1956 Consent Decree, 13 R.R. 2d 2141 (D.N.J. 1956). 关于该和解令对贝尔实验室与UNIX开放源码的影响，参见 Salus, P. H. (1994). *A Quarter Century of UNIX*. Addison-Wesley, Ch. 2–3.
-    
+
 [^76]: Bill Gates, “An Open Letter to Hobbyists,” *Homebrew Computer Club Newsletter*, February 3, 1976.
-    
+
 [^19]: National Commission on New Technological Uses of Copyrighted Works (CONTU), *Final Report* (1978); 美国国会于1980年通过修正案，将计算机程序明确纳入版权法保护，参见 Pub. L. No. 96-517, 94 Stat. 3015 (1980); 相关立法史参见 *Apple Computer, Inc. v. Franklin Computer Corp.*, 714 F.2d 1240 (3d Cir. 1983) 判决书中对CONTU建议的引用。
-    
+
 [^20]: *Apple Computer, Inc. v. Franklin Computer Corp.*, 714 F.2d 1240 (3d Cir. 1983). 该判决明确认定目标代码（object code）和操作系统程序均属于版权法保护的“文字作品”。
-    
+
 [^21]: 关于1956年AT&T和解令禁止其进入计算机商业市场、以及1984年拆分后UNIX商业化的历史，参见 *United States v. AT&T*, 552 F. Supp. 131 (D.D.C. 1982); 以及 Salus, P. H. (1994). *A Quarter Century of UNIX*. Addison-Wesley, Ch. 6–7.
-    
+
 [^77]: Stallman, R. M. (1983). Initial Announcement of the GNU Project (27 September 1983); Stallman, R. M. (1985). The GNU Manifesto. *Dr. Dobb’s Journal of Software Tools*, 10(3), 30–35; 自由软件基金会（Free Software Foundation）于1985年10月正式成立。参见 https://www.gnu.org/gnu/initial-announcement.html 、https://www.gnu.org/gnu/manifesto.html 及 https://www.fsf.org/about/。
-    
+
 [^78]: GNU General Public License, Version 2 (1991) 与 Version 3 (2007) 全文，见 https://www.gnu.org/licenses/gpl.html；关于“Copyleft”的法律机制与“病毒式传染”条款，参见 Stallman, R. M. (2002). *Free Software, Free Society: Selected Essays of Richard M. Stallman*. GNU Press, Ch. 1–3。
-    
+
 [^79]: 关于1998年开放源代码促进会（Open Source Initiative, OSI）的成立与“开源”对“自由软件”的术语替换，参见 Raymond, E. S. (1999). *The Cathedral and the Bazaar*. O’Reilly, Ch. 1; OSI 官方历史声明，见 https://opensource.org/history。
-    
+
 [^80]: 关于AWS将Redis与Elasticsearch托管为商业云服务并引发原项目方抗议与许可证变更的经过，参见 Redis Labs 2020年与2024年关于许可证变更的公开声明，Elastic 2021年1月关于变更许可证的官方公告，以及相关行业报道。具体营收规模以AWS公开财报口径为准，难以精确拆分。
-    
+
 [^81]: Redis 2024年3月宣布新增 RSALv2 与 SSPLv1 两种许可（不再使用BSD-3-Clause）；Elastic 2021年1月宣布将Elasticsearch与Kibana从Apache 2.0迁至SSPL与Elastic License；MongoDB 2018年10月宣布从AGPLv3迁至SSPL。具体时间与许可条款以各公司官方公告为准。
-    
+
 [^82]: GNU Affero General Public License, Version 3 (2007), 见 https://www.gnu.org/licenses/agpl-3.0.html；第13条（Remote Network Interaction）的起草背景与立法意图，见自由软件基金会官方FAQ。
-    
+
 [^83]: Google Open Source Programs Office, *Open Source Compliance Policies* 及相关内部合规指南（公开版本）；微软、亚马逊、苹果等公司亦有类似内部开源合规政策。具体政策文本随公司版本更新而变动，引用时应以最新公开版本为准。
-    
+
 [^84]: 同[^81]，具体时间与许可条款以各公司官方公告为准。
-    
+
 [^85]: Cloud Native Computing Foundation, *Charter* 与 *Project Acceptance Policy*；CNCF 官方 IP Policy 与 Graduation Criteria 中对许可协议的要求，见 https://www.cncf.io/ 相关文档。
+
